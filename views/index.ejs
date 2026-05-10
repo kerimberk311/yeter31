@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Kontrol Paneli</title>
+    <style>
+        body { background: #050505; color: white; font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .glass { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 30px; border-radius: 20px; text-align: center; width: 300px; box-shadow: 0 0 30px rgba(0, 242, 255, 0.1); }
+        h1 { color: #00f2ff; font-size: 18px; text-transform: uppercase; margin-bottom: 25px; }
+        .box { background: rgba(0,0,0,0.4); margin-bottom: 12px; padding: 15px; border-radius: 10px; border-left: 3px solid #00f2ff; text-align: left; }
+        .label { font-size: 10px; color: #666; text-transform: uppercase; }
+        .value { font-size: 14px; font-weight: bold; margin-top: 5px; }
+    </style>
+</head>
+<body>
+    <div class="glass">
+        <h1>Sistem Durumu</h1>
+        <div class="box">
+            <div class="label">Bot</div>
+            <div class="value"><%= botTag %></div>
+        </div>
+        <div class="box">
+            <div class="label">Durum</div>
+            <div class="value" style="color: #00ff88;"><%= botStatus %></div>
+        </div>
+        <div class="box">
+            <div class="label">Hedef Kullanıcı</div>
+            <div class="value"><%= hedefIsim %></div>
+        </div>
+        <div class="box">
+            <div class="label">Ses Durumu</div>
+            <div class="value"><%= hedefSesteMi %></div>
+        </div>
+    </div>
+</body>
+</html>
